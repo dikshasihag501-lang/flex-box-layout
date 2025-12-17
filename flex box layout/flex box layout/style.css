@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&display=swap');
+
+* {
+    font-family: "Acme", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.box {
+    background-color: black;
+    border: 1px solid black;
+    width: 1207px;
+    height: 540px;
+    top: 270px;
+    left: 357px;
+}
+
+.parent-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+div p {
+    color: white;
+    align-items: center;
+    justify-content: center;
+    text-size-adjust: initial;
+    font-weight: 400;
+    font-size: 70px;
+    letter-spacing: 0;
+    text-align: center;
+}
+
+body {
+    background-color: black;
+}
+
+
+.color {
+    background: linear-gradient(241.16deg, rgba(255, 119, 233, 0.97) 17.37%, #0500FF 500%);
+    color: transparent;
+    background-clip: text;
+    display: inline-block;
+}
